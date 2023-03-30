@@ -8,4 +8,4 @@ module.exports = {
       beforeFiles: [{ source: '/assets/:path*', destination: '/:path*' }],
     }
   },
-}
+};

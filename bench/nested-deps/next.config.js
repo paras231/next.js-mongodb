@@ -6,4 +6,4 @@ module.exports = {
     ignoreDuringBuilds: true,
   },
   swcMinify: true,
-}
+};

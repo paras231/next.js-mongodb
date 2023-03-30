@@ -3,4 +3,4 @@ module.exports = {
     appDir: true,
     runtime: 'experimental-edge',
   },
-}
+};

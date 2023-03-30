@@ -12,9 +12,9 @@
   "author": "Joe Haddad <timer@vercel.com>",
   "license": "MIT",
   "scripts": {
-    "build": "rimraf dist && tsc -d -p tsconfig.json",
+    "build": "node init && rimraf dist && tsc -d -p tsconfig.json",
     "prepublishOnly": "cd ../../ && turbo run build",
-    "dev": "tsc -d -w -p tsconfig.json",
+    "dev": "node init && tsc -d -w -p tsconfig.json",
     "test-pack": "cd ../../ && pnpm test-pack react-refresh-utils"
   },
   "peerDependencies": {

@@ -5,4 +5,4 @@ module.exports = {
     appDir: true,
     serverComponentsExternalPackages: ['conditional-exports-optout'],
   },
-}
+};

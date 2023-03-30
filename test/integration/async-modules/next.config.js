@@ -4,4 +4,4 @@ module.exports = {
     config.experiments.topLevelAwait = true
     return config
   },
-}
+};

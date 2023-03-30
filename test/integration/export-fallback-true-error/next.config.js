@@ -4,4 +4,4 @@ module.exports = {
       '/first': { page: '/[slug]' },
     }
   },
-}
+};

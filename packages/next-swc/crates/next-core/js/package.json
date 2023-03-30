@@ -5,10 +5,10 @@
   "license": "UNLICENSED",
   "private": true,
   "scripts": {
-    "build": "pnpm build:compiled && pnpm check",
-    "build:compiled": "node build.mjs",
+    "build": "node init && pnpm build:compiled && pnpm check",
+    "build:compiled": "node init && node build.mjs",
     "check": "tsc --noEmit",
-    "dev": "pnpm build"
+    "dev": "node init && pnpm build"
   },
   "dependencies": {
     "@vercel/turbopack-dev-runtime": "https://gitpkg.now.sh/vercel/turbo/crates/turbopack-dev/js?turbopack-230321.3",

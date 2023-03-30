@@ -27,4 +27,4 @@ module.exports = {
       '/index': ['public/exclude-me/**/*'],
     },
   },
-}
+};

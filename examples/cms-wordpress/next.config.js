@@ -16,4 +16,4 @@ module.exports = {
       'secure.gravatar.com',
     ],
   },
-}
+};

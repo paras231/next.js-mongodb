@@ -5,4 +5,4 @@ const nextConfig = {
   reactStrictMode: true,
 }
 
-module.exports = withMakeswift(nextConfig)
+module.exports = withMakeswift(nextConfig);

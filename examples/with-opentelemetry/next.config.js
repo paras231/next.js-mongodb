@@ -3,4 +3,4 @@ module.exports = {
     instrumentationHook: true,
     appDir: true,
   },
-}
+};

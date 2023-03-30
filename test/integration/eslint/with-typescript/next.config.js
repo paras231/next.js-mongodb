@@ -3,4 +3,4 @@ module.exports = {
     appDir: true,
   },
   distDir: '.build',
-}
+};

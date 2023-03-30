@@ -5,4 +5,4 @@ const nextConfig = {
   /* regular next.js config options here */
 }
 
-module.exports = withPreact(nextConfig)
+module.exports = withPreact(nextConfig);

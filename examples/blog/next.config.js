@@ -9,4 +9,4 @@ const nextConfig = {
   // any configs you need
 }
 
-module.exports = withNextra(nextConfig)
+module.exports = withNextra(nextConfig);
